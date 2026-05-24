@@ -1,0 +1,11 @@
+[project]
+name = "ollama-chat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agno>=2.6.9",
+    "ollama>=0.6.2",
+    "openai>=2.38.0",
+]
